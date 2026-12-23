@@ -437,3 +437,19 @@ recommended Manager Agent runtime.
 MIT. See [LICENSE](LICENSE).
 
 For unattended Auto Fix and PR checks, see [durable event supervision](docs/scenarios/event-supervision.md) for persistent Linux monitoring and result recovery.
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
